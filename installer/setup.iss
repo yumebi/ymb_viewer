@@ -1,5 +1,5 @@
 #define MyAppName "YMB イメージビューワー"
-#define MyAppVersion "1.1.8"
+#define MyAppVersion "1.1.9"
 #define MyAppPublisher "yumebi"
 #define MyAppExeName "Hamana.Viewer.exe"
 #define PublishDir "..\src\Hamana.Viewer\bin\Release\net11.0-windows\win-x64\publish"
