@@ -2,7 +2,7 @@
 #define MyAppVersion "1.1.8"
 #define MyAppPublisher "yumebi"
 #define MyAppExeName "Hamana.Viewer.exe"
-#define PublishDir "..\src\Hamana.Viewer\bin\Release\net10.0-windows\win-x64\publish"
+#define PublishDir "..\src\Hamana.Viewer\bin\Release\net11.0-windows\win-x64\publish"
 
 [Setup]
 AppId={{586A2C99-9CCE-429B-B7E3-E4D5BFFD3BD1}

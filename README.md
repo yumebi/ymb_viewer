@@ -43,7 +43,7 @@ dotnet run
 
 ## 技術スタック
 
-- **言語/フレームワーク**: C# / .NET 10 (`net10.0-windows`) + WPF
+- **言語/フレームワーク**: C# / .NET 11 (`net11.0-windows`) + WPF
 - **画像デコード**: `BitmapImage`(WICベース)、アニメーション WebP は SkiaSharp、周辺ページを非同期先読みキャッシュ
 - **フィルター処理**: `WriteableBitmap`によるCPUピクセル処理(明るさ/コントラスト/彩度/簡易アンシャープマスク)、デバウンス付き非同期適用
 - **設定/データ永続化**: JSON、`%APPDATA%`配下に保存(DB不使用)
